@@ -315,13 +315,13 @@ Controlled pictorial cues
 
 ## BibTex
 ```bibtex
-@misc{liu2026disentanglingpictorialcueunderstanding,
-      title={Disentangling Pictorial Cue Understanding from Language Bias in VLMs via Depth Ordering Task},
-      author={Yiqian Liu and Iuliia Kotseruba and John K. Tsotsos},
-      year={2026},
-      eprint={2607.01503},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2607.01503},
+@inproceedings{liu2026disentangling,
+  title={Disentangling Pictorial Cue Understanding from Language Bias in VLMs via Depth Ordering Task},
+  author={Liu, Yiqian and Kotseruba, Iuliia and Tsotsos, John K},
+  booktitle={ECCV},
+  pages={643--660},
+  year={2026},
+  organization={Springer},
+  isbn="978-3-032-37020-4"
 }
 ```
